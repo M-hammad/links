@@ -126,13 +126,13 @@
       /* ---------- الكلمة الكبيرة ---------- */
       .bigword {
         overflow: hidden;
-        padding: 3.5rem 0 0.5rem;
+        padding: 2rem 0 0.25rem;
         text-align: center;
       }
       .bigword span {
         display: inline-block; white-space: nowrap;
         font-weight: 900; line-height: 1.5;
-        font-size: clamp(3.6rem, 21vw, 7.5rem);
+        font-size: clamp(3rem, 17vw, 7rem);
         padding: 0 0.15em;
         background: linear-gradient(100deg, var(--yellow) 0%, #FFF1A8 45%, #4C8DF0 100%);
         -webkit-background-clip: text; background-clip: text;
@@ -392,7 +392,7 @@
             if (r.bottom < -50 || r.top > vh + 50) continue;
             var t = (r.top + r.height / 2 - vh / 2) / vh; /* -0.5 فوق … 0.5 تحت */
             var dir = parseFloat(words[i].getAttribute("data-dir")) || 1;
-            words[i].firstElementChild.style.setProperty("--w", (t * 55 * dir).toFixed(2));
+            words[i].firstElementChild.style.setProperty("--w", (t * 16 * dir).toFixed(2));
           }
         }
         function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
